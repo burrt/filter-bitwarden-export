@@ -1,5 +1,7 @@
 # Bitwarden CSV filter
 
+## Overview
+
 Replaces a Bitwarden CSV export **in place**, keeping only `type`, `name`,
 `fields`, `login_uri` and `login_username`.
 
@@ -14,3 +16,9 @@ The script reads one complete row at a time, including any password.
 Keep the result private. Custom `fields` can contain secrets.
 
 The idea of this tool is to have a script for AI platforms to use safely with deterministic results that we can review.
+
+## Tests
+
+```sh
+python3 -m unittest -v
+```
